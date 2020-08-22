@@ -98,7 +98,7 @@ var builders = map[string]builderFunc{
   builderKey("DndRace", "string"): dndRaceBuilder,
 }
 ```
-Add now a test for this:
+Add add a test:
 ```go
 // dnd_test.go
 func TestDndBuild(t *testing.T) {
