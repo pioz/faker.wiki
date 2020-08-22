@@ -1,6 +1,6 @@
 If you want to add new generator functions to the `faker` package please follow these steps:
 
-1. Generator functions should be grouped in namespaces, for example, "address", "internet", "country", "number"... so think a name for your namespace. In this example "dnd" (Dungeons & Dragons).
+1. Generator functions should be grouped in "namespaces", for example, "address", "internet", "country", "number"... so think a name for your namespace. In this example "dnd" (Dungeons & Dragons).
 2. Create two files in the root of the project: `dnd.go` and `dnd_test.go`
 3. Write and test the generator functions:
 
