@@ -65,18 +65,12 @@ Please use as key the namespace ("dnd") and as variable name `[namespace]Data` (
 Now to use the fake data just added you can use the `faker.GetData` function:
 ```go
 func DndClass() string {
-  value, err := GetData("dnd", "class")
-  if err != nil {
-    panic(err)
-  }
+  value, _ := GetData("dnd", "class")
   return value.(string)
 }
 
 func DndRace() string {
-  value, err := GetData("dnd", "race")
-  if err != nil {
-    panic(err)
-  }
+  value, _ := GetData("dnd", "race")
   return value.(string)
 }
 ```
